@@ -38,3 +38,6 @@ print("y shape:", y_array.shape)
 
 print("\nFirst two rows of X:")
 print(X_array[:2])
+
+print("\nRenewal Counts:")
+print(members["renewed"].value_counts())
