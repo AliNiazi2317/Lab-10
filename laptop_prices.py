@@ -34,3 +34,6 @@ print("\nTwo laptops with lowest price per GB:")
 print(
     laptops.sort_values("price_per_gb").head(2)
 )
+# Print only Dell laptops
+print("\nDell Laptops:")
+print(laptops[laptops["brand"] == "Dell"])
